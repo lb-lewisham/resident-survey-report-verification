@@ -1,0 +1,6 @@
+# Respondents' data: IP addresses, full postcodes, free text
+raw_data.csv
+# The council's report: not ours to redistribute
+resident_consultation_report.pdf
+__pycache__/
+.ipynb_checkpoints/
