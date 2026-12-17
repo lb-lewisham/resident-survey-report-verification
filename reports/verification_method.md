@@ -1,24 +1,14 @@
 # Verification method: Resident Consultation 2026 report
 
-**Question:** does the report (Appendix B2, Nov 2026; `resident_consultation_report.pdf`) reflect the raw data?
-**Raw data:** `raw_data.csv`, the export from Citizen Space, the online platform that hosted the survey: 982 responses, 126 columns.
-
-## Files
-| File | What it is |
-|---|---|
-| `verification_report.md` / `.pdf` | The findings: what should change in the report, most important first, plus survey design issues |
-| `survey_reconstruction_and_design_review.md` | The questionnaire rebuilt question by question, its design issues, and data collected but not reported |
-| `verify_report.ipynb` | The verification notebook: every figure from the data is computed here |
-| `verify_lib.py` | Helper functions, and the report's figures (`REPORT_*` constants) that the notebook compares with the data; Table 5's theme counts are in `nlp_themes.py` |
-| `theme_analysis/` | Theme check for Table 5: `nlp_themes.py` (keyword rules, topic model) |
-| `README.md`, `environment.yml` | Installation and running; the Python environment |
+**Question:** does the report (Appendix B2, Nov 2026; `data/resident_consultation_report.pdf`) reflect the raw data?
+**Raw data:** `data/raw_data.csv`, the export from Citizen Space, the online platform that hosted the survey: 982 responses, 126 columns.
 
 ## Where each kind of statement comes from
 | Statement | Source |
 |---|---|
-| A number from the data | Code: `verify_report.ipynb` |
-| A claim about the free-text themes | Code: `theme_analysis/nlp_themes.py`, run in notebook §8 |
-| A report figure being checked | Manually typed into `verify_lib.py` (Table 5: `nlp_themes.py`) from the report's text |
+| A number from the data | Code: `notebooks/verify_report.ipynb` |
+| A claim about the free-text themes | Code: `src/nlp_themes.py`, run in notebook §8 |
+| A report figure being checked | Manually typed into `src/verify_lib.py` (Table 5: `src/nlp_themes.py`) from the report's text |
 | What the report says or leaves out | Read from the report |
 | Borough figures | The report's own; not checked against the Census |
 | Other facts from outside the data (e.g. Lewisham's population) | Marked **[external]** in the findings (`verification_report.md`) |

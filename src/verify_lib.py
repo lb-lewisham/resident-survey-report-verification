@@ -1,8 +1,8 @@
-"""Helpers and transcribed report figures for verify_report.ipynb.
+"""Helpers and transcribed report figures for notebooks/verify_report.ipynb.
 
 The notebook does the analysis; this module holds the plumbing:
   - REPORT_* constants: every figure transcribed by hand from the PDF report, except Table 5's
-    theme counts, which are in theme_analysis/nlp_themes.py
+    theme counts, which are in nlp_themes.py
   - loading the Citizen Space export and finding columns by header text
   - check_pct / check_count / check_claim: compare a reported value with recomputed values
   - postcode parsing, PDF text extraction and quote matching
@@ -18,9 +18,9 @@ from pathlib import Path
 
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent
-CSV = HERE / "raw_data.csv"
-PDF = HERE / "resident_consultation_report.pdf"
+DATA = Path(__file__).resolve().parent.parent / "data"   # the inputs (not in the repository)
+CSV = DATA / "raw_data.csv"
+PDF = DATA / "resident_consultation_report.pdf"
 NA = "Not Answered"   # how Citizen Space records a skipped single-choice question
 
 # --------------------------------------------------------------------------

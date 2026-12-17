@@ -9,12 +9,12 @@ Methods
                          told the themes. Shows whether the report's themes emerge from the
                          data on their own, and whether there are topics the report misses.
 
-Output (printed; shown with explanations in verify_report.ipynb, section 8)
+Output (printed; shown with explanations in notebooks/verify_report.ipynb, section 8)
   - report vs keyword counts, ranks and shares per theme
   - NMF topics with top words and best-matching keyword themes
 
-Usage
-  python3 nlp_themes.py
+Usage (from the repository's top folder)
+  python src/nlp_themes.py
 """
 import re
 import warnings
@@ -26,8 +26,7 @@ from sklearn.decomposition import NMF
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 
 warnings.filterwarnings("ignore", message="This pattern is interpreted as a regular expression")
-HERE = Path(__file__).resolve().parent
-RAW = HERE.parent / "raw_data.csv"
+RAW = Path(__file__).resolve().parent.parent / "data" / "raw_data.csv"
 Q12_FRAGMENT = "tell us if we have missed anything here"
 SEED = 2026
 

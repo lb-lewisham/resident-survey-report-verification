@@ -13,7 +13,7 @@ The questionnaire as reconstructed from the report and the raw data, with respon
 - 982 responses.
 - Every respondent visited all nine pages, so there was no routing or skip logic.
 
-**Where the evidence comes from:** question wording is from Appendix A, field labels from the CSV column headers. Every count and every ⚠ finding about the data is produced by `verify_report.ipynb`:
+**Where the evidence comes from:** question wording is from Appendix A, field labels from the CSV column headers. Every count and every ⚠ finding about the data is produced by `notebooks/verify_report.ipynb`:
 - §1: survey metadata
 - §6: per-question counts and design checks
 
