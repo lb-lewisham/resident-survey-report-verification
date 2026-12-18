@@ -6,13 +6,13 @@
 
 1. **4.19, wrong base.** Homeowners are "around 66% of those who answered", but 65.7% is of all 982 respondents; of those who answered it's 68.6%, so the skew is understated. (For Black respondents the same mislabel doesn't change the number: 5.7% vs 6.2%, both about 6%.)
 
-2. **4.12 leaves out two themes:** active travel (47 mentions, as many as transport and young people, which are listed) and survey and outcome design (22, more than "no community left behind", 21, which is listed). The latter is the criticism of the consultation itself, likely under-counted already (`verification_report.md`, item 10).
+2. **4.12 leaves out two themes:** active travel (47 mentions, as many as transport and young people, which are listed) and survey and outcome design (22, more than "no community left behind", 21, which is listed). The latter is the criticism of the consultation itself, which the report may already under-count (`verification_report.md`, item 10).
 
 3. **4.11** repeats the report's "613 open-text responses" (the data has 611), and rewords two theme titles, dropping "gentrification" from housing and "safety" from crime.
 
-4. **5.6 wrongly says staff agree with residents "particularly around housing".** On housing they disagree most: staff ranked affordable homes and safe, well-maintained homes 1st and 2nd of 7 in "The foundations of a good life"; residents ranked them 4th (42.1%) and last (29.0%) (Table 1). They agree on homelessness (1st for both, Table 2).
+4. **5.6 overstates how far staff agree with residents "particularly around housing".** They agree on homelessness (1st for both, Table 2), but not on homes: staff ranked affordable homes and safe, well-maintained homes 1st and 2nd of 7 in "The foundations of a good life"; residents ranked them 4th (42.1%) and last (29.0%) (Table 1).
 
-5. **6.2** attributes the expansion of Mission 2 to consultation feedback on older adults, children and young people. The report doesn't support this: no "what have we missed?" theme concerns older people, and the young-people theme is joint 9th of 15. The point may come from other engagement; its source should be named.
+5. **6.2 credits the two new Mission 2 outcomes (older adults, children and young people) to consultation feedback that the resident consultation doesn't show.** No "what have we missed?" theme is about older people; the young-people theme is joint 9th of 15, and only one respondent is reported as saying young people were left out; and the existing outcomes for these groups were chosen by about half of respondents (53.8%, 50.7%), which shows support, not a gap. If the feedback came from other engagement (e.g. Young Advisors, 4.25–4.27), the plan should say so.
 
 6. **Wording.**
    - 4.7: "Safer neighbourhoods" for the outcome "people *feel* safe".
