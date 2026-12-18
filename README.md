@@ -11,6 +11,7 @@ An independent check of whether the council's consultation report (Appendix B2, 
 | `reports/verification_report.md` / `.pdf` | The findings: what should change in the report, most important first, plus survey design issues |
 | `reports/survey_reconstruction_and_design_review.md` | The questionnaire rebuilt question by question, its design issues, and data collected but not reported |
 | `reports/verification_method.md` | How the verification works, where each kind of statement comes from, and its limits |
+| `reports/plan_headline_check.md` | Whether the plan document "Evidence, engagement and how they shaped Our Plan for Lewisham" (Dec 2026) takes over the report's findings correctly |
 | `notebooks/verify_report.ipynb` | The analysis: every figure from the data is computed here |
 | `src/verify_lib.py` | Helper functions, and the report's figures (typed in by hand) that the notebook compares with the data |
 | `src/nlp_themes.py` | Theme check for Table 5 (keyword rules, topic model), with Table 5's figures |

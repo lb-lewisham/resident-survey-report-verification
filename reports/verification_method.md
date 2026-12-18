@@ -29,4 +29,4 @@
 
 ## Limits
 - **Themes:** the keywords are taken only from the report's own description of each theme, as a proxy for what residents wrote, and haven't been checked against the residents' actual answers. Answers that make a point in other words are missed, and passing mentions are counted, so the theme comparisons are indicative.
-- **Paper responses:** the 3 paper responses aren't marked in the export.
+- **Paper responses:** the export has no paper/online field, but the 3 paper responses can almost certainly be identified: they are the only responses with Activity State "closed", each was created and submitted in the same second, and all were entered on 4 November, after the last online submission on 1 November. This is an inference from the metadata, not a label.
